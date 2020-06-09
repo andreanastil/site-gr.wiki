@@ -1,0 +1,31 @@
+Το tagcloud εμφανίζεται στο sidebar της σελίδας Ανακοινώσεις και αποτελείται από links με τους τίτλους των tags, τα οποία οδηγούν σε σχετικές σελίδες με τις ανακοινώσεις που περιέχουν το κάθε tag.
+
+# Αλλαγές στο site-gr
+
+Για τη δημιουργία του archive και των σελίδων των tags, χρησιμοποιείται το plugin jekyll-archives.
+
+Στη συνέχεια, στο αρχείο _config.yml, ο τύπος του tag_archieve (καθώς και του category_archieve για πιθανές μελλοντικές εφαρμογές) είναι απαραίτητο να αλλάξει σε jekyll-archives.
+
+Επιπλέον, προστίθεται το layout για τις σελίδες των tags με τον ακόλουθο τρόπο: 
+
+![image](https://user-images.githubusercontent.com/22656813/84140817-db39d380-aa5a-11ea-9cb9-d17f9eb085af.png)
+
+Oρίζονται επίσης, με τρόπο δυναμικό, τα permalinks για τη κάθε σελίδα του tag (και του category).
+
+Τέλος, στη σελίδα με τις ανακοινώσεις (posts.html), προστίθεται το tag_cloud = true, το οποίο χρησιμοποιείται από το αποθετήριο του θέματος και ελέγχει την εμφάνιση του tagcloud.
+
+# Αλλαγές στο minimal-ionio
+
+Στο αποθετήριο minimal-ionio, είναι απαραίτητη η προσθήκη μιας σελίδας (generate_tag_cloud.html), η οποία δημιουργεί το tagcloud. Ο κώδικας του tagcloud είναι γραμμένος σε Liquid. Αρχικά, δημιουργείται μια λίστα tags, που περιέχει όλα τα tags των ανακοινώσεων (posts). Έπειτα, προσαρμόζεται το μέγεθος του κάθε στοιχείου (span) του tag, ανάλογα με τη συχνότητα χρήσης του. Το κάθε στοιχείο tag στοιχίζεται το ένα κάτω από το άλλο.
+
+Αφού οριστεί ο τρόπος δημιουργίας του tagcloud, είναι απαραίτητο να οριστεί το σημείο όπου είναι επιθυμητή η δημιουργία του. Το αρχείο sidebar.html περιέχει το sidebar της ιστοσελίδας και ελέγχει την εμφάνιση των κατάλληλων αρχείων ανάλογα με τον "τύπο" της ιστοσελίδας. Ο "τύπος" της ιστοσελίδας των ανακοινώσεων posts.html του αποθετηρίου site-gr ορίζεται με το tag_cloud = true, και έτσι η ιστοσελίδα αυτή εμφανίζει το tagcloud στο σημείο του sidebar. 
+
+![image](https://user-images.githubusercontent.com/22656813/84141277-98c4c680-aa5b-11ea-81ff-14326d77e6fb.png)
+
+
+
+### References:
+
+* https://www.siteleaf.com/blog/tag-pages-in-jekyll-and-siteleaf/
+* https://superdevresources.com/tag-cloud-jekyll/
+* http://vvv.tobiassjosten.net/jekyll/jekyll-tag-cloud/
