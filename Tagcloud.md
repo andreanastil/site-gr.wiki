@@ -31,9 +31,14 @@ Oρίζονται επίσης, με τρόπο δυναμικό, τα permalink
 
   
 
-### Σχετικό PR: 
+### Σχετικά PR: 
 
 * https://github.com/ioniodi/site-gr/pull/128
+* https://github.com/ioniodi/site-gr/pull/99
+
+### Σχετικά Issues: 
+* https://github.com/ioniodi/site-gr/issues/111
+* https://github.com/ioniodi/site-gr/issues/59
 
 ### References:
 
